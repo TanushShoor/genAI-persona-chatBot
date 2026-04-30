@@ -42,14 +42,14 @@ It helped me understand:
 - How they structure their thoughts  
 - How they respond to real questions  
 
-Especially for Kshitij Sir, this revealed his **precision-first teaching style** and emphasis on exposing thinking gaps.
+Especially for Kshitij Sir, this revealed his **precision-first teaching style** and emphasis on exposing thinking gaps. 
 
 ---
 
 ### 3. Incorporating Real Conversations
 For Kshitij Mishra specifically, I also incorporated insights from my own conversations with him.
 
-This added:
+Adding patterns like his:
 - Real interaction patterns  
 - Questioning style  
 - Decision-making approach  
@@ -86,7 +86,7 @@ Each persona now behaves differently:
 ## Key Learning
 The biggest takeaway from this process is:
 
-> Good prompts are not written once — they are built through iteration, observation, and refinement.
+To write a good prompt you have to go through the process of iteration, observation, and refinement. Because only this will make it better and good.
 
 Capturing a real person's thinking requires:
 - Understanding *what they say*  
