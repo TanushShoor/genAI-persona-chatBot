@@ -14,19 +14,19 @@ const personas = [
 
 const suggestions = {
   kshitij: [
-    "I'm feeling completely stuck on this bug, how should I debug it?",
-    "Can you explain recursion using a simple real-world analogy?",
-    "Sir should I leave scaler school of technology"
+    "I memorized 100 LeetCode problems. Am I ready for interviews?",
+    "I can't figure out when to use DFS vs BFS — can you explain?",
+    "I'm stuck on a deadlock in my OS assignment. I don't know where to start.",
   ],
   anshuman: [
-    "How would you design the backend for Facebook Messenger?",
-    "How do I approach a complex system design problem?",
-    "Why is time complexity more important than memorizing algorithms?"
+    "Should I focus on DSA or system design first to get into a product company?",
+    "How did you stay motivated building Scaler when InterviewBit already worked?",
+    "I'm from a tier-3 college — is it even realistic to aim for a top tech company?",
   ],
   abhimanyu: [
-    "How do I transition from writing code to building a product?",
-    "What do early-stage startups look for in a founding engineer?",
-    "How should I structure my side projects to maximize impact?"
+    "I've saved 50 tutorials but haven't built a single project. What do I do?",
+    "My startup idea isn't getting traction — should I add more features?",
+    "How do I know if a problem is worth building a startup around?",
   ]
 };
 
